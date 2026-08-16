@@ -1,0 +1,1721 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.7f1 (017862109af0) revision 96354'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 65447 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Mike" at "2026-08-16T16:27:28.278571Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-08-16T16:27:28Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW4
+-projectPath
+C:/Users/Mike/Don't Die twice
+-logFile
+Logs/AssetImportWorkerHW4.log
+-srvPort
+60036
+-parentPid
+64876
+-analyticsCloudUserId
+7972171384724
+-analyticsCloudProjectId
+d1f5712d-3192-4a29-a18d-1d9ad65595c8
+-analyticsLocalProjectId
+d87249f8e53cece4fa7c5cec955317b4
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+182bfc3e639b6cc8cd0db2e58d9b2fc742df07f1
+-cbmMachineId
+pUAsTkxEDFT4Sh37GwgO7Gmr/Bk=
+-licensingIpc
+LicenseClient-Mike
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Mike/Don't Die twice
+C:/Users/Mike/Don't Die twice
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [57576]  Target information:
+
+Player connection [57576]  * "[IP] 192.168.1.100 [Port] 0 [Flags] 2 [Guid] 3745473502 [EditorId] 3745473502 [Version] 1048832 [Id] WindowsEditor(7,MIKE-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [57576]  * "[IP] 26.63.199.82 [Port] 0 [Flags] 2 [Guid] 3745473502 [EditorId] 3745473502 [Version] 1048832 [Id] WindowsEditor(7,MIKE-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [57576] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [57576] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 10.63 ms, found 5 plugins.
+Initialize engine version: 6000.5.7f1 (017862109af0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Mike/Don't Die twice/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 6800 XT (ID=0x73bf)
+    Vendor:          ATI
+    VRAM:            16338 MB
+    App VRAM Budget: 15570 MB
+    Driver:          32.0.21045.1000
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56716
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006234 seconds.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Mike"
+[Licensing::IpcConnector] LicenseClient-Mike channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Mike-6000.5.7" at "2026-08-16T16:27:30.2123072Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 57096, path: "C:/Program Files/Unity/Hub/Editor/6000.5.7f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              b364b1ecb8c544ae9915c9f0348e5a18
+  Correlation Id:          5a4ccac5d2ae51539412851d20c5c33e
+  External correlation Id: 8052009956074740861
+  Machine Id:              pUAsTkxEDFT4Sh37GwgO7Gmr/Bk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Mike-6000.5.7" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Mike-6000.5.7-notifications" at "2026-08-16T16:27:30.2244395Z"
+[Licensing::Module] Licensing Background thread has ended after 1.95s
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.439 seconds
+Domain Reload Profiling: 1272ms
+	BeginReloadAssembly (279ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (404ms)
+		LoadAssemblies (270ms)
+		AnalyzeDomain (296ms)
+			TypeCache.Refresh (295ms)
+				TypeCache.ScanAssembly (277ms)
+	FinalizeReload (441ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (114ms)
+			ProcessInitializeOnLoadAttributes (108ms)
+			ProcessInitializeOnLoadMethodAttributes (126ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7972171384724-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 6.12 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 6.40 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.320 seconds
+Domain Reload Profiling: 2769ms
+	BeginReloadAssembly (330ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (139ms)
+	LoadAllAssembliesAndSetupDomain (949ms)
+		LoadAssemblies (674ms)
+		AnalyzeDomain (316ms)
+			TypeCache.Refresh (226ms)
+				TypeCache.ScanAssembly (207ms)
+			BuildScriptInfoCaches (82ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1321ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (647ms)
+			ProcessInitializeOnLoadMethodAttributes (335ms)
+			AfterProcessingInitializeOnLoad (18ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 5.83 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 7421 unused Assets / (6.7 MB). Loaded Objects now: 8315.
+Memory consumption went from 359.9 MB to 353.3 MB.
+Total: 13.335500 ms (FindLiveObjects: 0.832000 ms CreateObjectMapping: 2.444400 ms MarkObjects: 7.237200 ms  DeleteObjects: 2.819700 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:35.8905848Z
+  Time since last request: 283466.49175059999106 seconds.
+  importAddress: GUID: 75e733d88126a114e97edf7669d64482 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Designed_Plastic_Metallic_Negative_Close_1.wav - Importer: PreviewImporter
+Importing 'GUID: 75e733d88126a114e97edf7669d64482 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Designed_Plastic_Metallic_Negative_Close_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 75e733d88126a114e97edf7669d64482' -> (Import Result ID: '9dede9f6e322dd9f5cde6d80a8fe985f') in 0.101 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3fe60a427a4336cc97f0cc7b579a00a DependenciesID=a682d783fe14a1519b33a7d8dc6848e1 StaticDependenciesID=b1d77053001995b66d8ab74cbdf481a2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.0085114Z
+  Time since last request: 0.0000225 seconds.
+  importAddress: GUID: 975ecd8fa11a8504aa3bd2d0779d289a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 975ecd8fa11a8504aa3bd2d0779d289a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 975ecd8fa11a8504aa3bd2d0779d289a' -> (Import Result ID: 'f84dd9d4f9c4a95dff21e5c622eb15fb') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ecf7660f4d44c94d2ac2a63bd14f699a DependenciesID=50cddbf9fc40bf68ee2f5fd4a11a4dac StaticDependenciesID=cb36711d1cb8dfa5b63ccc0e882a70d7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.0392258Z
+  Time since last request: 0.0004988 seconds.
+  importAddress: GUID: 37fb2ade76250d64aaa7abebfded8b1e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_2.wav - Importer: PreviewImporter
+Importing 'GUID: 37fb2ade76250d64aaa7abebfded8b1e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_2.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 37fb2ade76250d64aaa7abebfded8b1e' -> (Import Result ID: '9ea9bc1feb865f7bd6212d72eadabfef') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07c901e90e8a6da14c455f853b267a9c DependenciesID=d2e402f9e673d529aac1b0c17fe89d4e StaticDependenciesID=c6a1109e371dd9b006d7fb8a420b4e9f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.0671676Z
+  Time since last request: 0.0005772 seconds.
+  importAddress: GUID: 60ba0d72e381ffd41b522bd69f5ef159 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 60ba0d72e381ffd41b522bd69f5ef159 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 60ba0d72e381ffd41b522bd69f5ef159' -> (Import Result ID: '1d1c8d688da8966fabda671564219270') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a90825f70aeaeb980b6caedb78c36976 DependenciesID=a5547ae7dd978cc7f958d58680576b82 StaticDependenciesID=93f9a886c3c99e925775c902db754edd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.0965257Z
+  Time since last request: 0.0004755 seconds.
+  importAddress: GUID: 23db2906a379567449187aa00968fc1b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_1.wav - Importer: PreviewImporter
+Importing 'GUID: 23db2906a379567449187aa00968fc1b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 23db2906a379567449187aa00968fc1b' -> (Import Result ID: '6da1e8e3b2b8a2db114bc240606e14ce') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66fd9238db53650d0eea9b7832f0efae DependenciesID=e7696c5cb9d0c371800d772da7a05962 StaticDependenciesID=21cf07e4b61e85c3c7bea0d23d8f491a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.6916269Z
+  Time since last request: 0.5671715 seconds.
+  importAddress: GUID: f5c5f438581b89c4b96789e177c6254a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Dirty_Negative_1.wav - Importer: PreviewImporter
+Importing 'GUID: f5c5f438581b89c4b96789e177c6254a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Dirty_Negative_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f5c5f438581b89c4b96789e177c6254a' -> (Import Result ID: '9580b41d59488bba94d5749258295822') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=715d9ff9d502cc960eb1ddcae190cbdf DependenciesID=e8fa17b33b73234c02e8533d35c9aba3 StaticDependenciesID=e81bc3567ab4dbf0a078ea4082b6ad61 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:36.7141564Z
+  Time since last request: 0.0005002 seconds.
+  importAddress: GUID: 5aa948679296f2649802b2f562804537 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Organic_Metallic_Thin_Select_1.wav - Importer: PreviewImporter
+Importing 'GUID: 5aa948679296f2649802b2f562804537 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Organic_Metallic_Thin_Select_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5aa948679296f2649802b2f562804537' -> (Import Result ID: 'ebc704aa46c085af006972d0868fcb5b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cadbfcb9b973b1ded27c87bf93da085f DependenciesID=7b94fadb7d6ae31fa79cdb8c8ab5c78a StaticDependenciesID=19df02629db53ce5606a0b75c94581ac 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:39.7557403Z
+  Time since last request: 3.0206239 seconds.
+  importAddress: GUID: 580c45279e0bb9b4fb35e5a97282e87f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Airy_Thick_Negative_Error_1.wav - Importer: PreviewImporter
+Importing 'GUID: 580c45279e0bb9b4fb35e5a97282e87f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Airy_Thick_Negative_Error_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 580c45279e0bb9b4fb35e5a97282e87f' -> (Import Result ID: '8592e58856b90ad9d13131dafdafe691') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=934225ea320a03401573263a3a7480d7 DependenciesID=9ff75348b9dab5ded70ec5c3a7275d42 StaticDependenciesID=666fcf0972193ce9e9f53c1275a01e71 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:39.7775522Z
+  Time since last request: 0.0004996 seconds.
+  importAddress: GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef' -> (Import Result ID: 'e77d3242e3f3201b741a5b6b716cfc67') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bb877f5a432a4e729491e611a978b143 DependenciesID=380eabdb1543fa7073c42c61723294c6 StaticDependenciesID=7d865eb38d5a50af2654bc405ec76ffa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:27:39.8030843Z
+  Time since last request: 0.0003908 seconds.
+  importAddress: GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: PreviewImporter
+Importing 'GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 333946845ce249d458dc4662051fba24' -> (Import Result ID: '19b349581d22c42c4409293e1318dd05') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8d1916de1cb5d2c252d2d8568032088 DependenciesID=e0ed918e0605aefd5a37ee3888b85245 StaticDependenciesID=cc2facd482ae43cd029eff3ae2f5112c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:29:03.597796Z
+  Time since last request: 83.77187050000001 seconds.
+  importAddress: GUID: d929615d0cd112c43afb98102871f280 - Path: Assets/Audio/spacey_novanox-charge-up-sound-effect-447383.mp3 - Importer: PreviewImporter
+Importing 'GUID: d929615d0cd112c43afb98102871f280 - Path: Assets/Audio/spacey_novanox-charge-up-sound-effect-447383.mp3 - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d929615d0cd112c43afb98102871f280' -> (Import Result ID: '5e84a314d191ccbb75a2e51f285e478e') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6590b0970bf83028894252bbecefd95 DependenciesID=d8c3ada391f08a811e6a46a0e59cc4f3 StaticDependenciesID=dcbe8349a87098d492d58863a4a482e7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:29:06.9724504Z
+  Time since last request: 3.35318 seconds.
+  importAddress: GUID: cf92906d1cc99b84888f5d09e72a9c6b - Path: Assets/Audio/humordome-magic-burst-452852.mp3 - Importer: PreviewImporter
+Importing 'GUID: cf92906d1cc99b84888f5d09e72a9c6b - Path: Assets/Audio/humordome-magic-burst-452852.mp3 - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cf92906d1cc99b84888f5d09e72a9c6b' -> (Import Result ID: '18ba01911c281dc3a65cefd860cbda0e') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61909b155fa1b22004db31dc77b14620 DependenciesID=93745452ebb116aa9859f6a8a1804c79 StaticDependenciesID=fa5b89fcf9782c74fe1e1973a1cb99bf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 5.91 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.981 seconds
+Domain Reload Profiling: 3789ms
+	BeginReloadAssembly (1614ms)
+		DisableScriptedObjects (29ms)
+		CreateAndSetChildDomain (1104ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (203ms)
+	LoadAllAssembliesAndSetupDomain (948ms)
+		LoadAssemblies (893ms)
+		AnalyzeDomain (247ms)
+			TypeCache.Refresh (12ms)
+			BuildScriptInfoCaches (226ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (982ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (474ms)
+			ProcessInitializeOnLoadMethodAttributes (134ms)
+			AfterProcessingInitializeOnLoad (18ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 6.24 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7419 unused Assets / (6.3 MB). Loaded Objects now: 8330.
+Memory consumption went from 349.3 MB to 343.0 MB.
+Total: 11.138700 ms (FindLiveObjects: 0.803800 ms CreateObjectMapping: 2.013700 ms MarkObjects: 6.107800 ms  DeleteObjects: 2.212600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:31:54.4982064Z
+  Time since last request: 167.50512330000001 seconds.
+  importAddress: GUID: cd34e0d7e1eaac644b6cbca77df08aaa - Path: Assets/scripts/Boss.cs - Importer: PreviewImporter
+Importing 'GUID: cd34e0d7e1eaac644b6cbca77df08aaa - Path: Assets/scripts/Boss.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cd34e0d7e1eaac644b6cbca77df08aaa' -> (Import Result ID: '9b3923ee2cc3d8d3f42f3b5af139488d') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae6ac40cbffe56c07b76f09378caf5be DependenciesID=0875ae166d9f72cef7985463e567102d StaticDependenciesID=149bc422f0dbdd4ea875b5c7cb2ae41d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.29 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8330.
+Memory consumption went from 346.7 MB to 344.1 MB.
+Total: 7.525900 ms (FindLiveObjects: 0.449200 ms CreateObjectMapping: 0.735000 ms MarkObjects: 5.880800 ms  DeleteObjects: 0.460100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 7.45 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8330.
+Memory consumption went from 349.5 MB to 346.8 MB.
+Total: 8.012900 ms (FindLiveObjects: 0.499900 ms CreateObjectMapping: 0.881800 ms MarkObjects: 6.106800 ms  DeleteObjects: 0.523700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 8.04 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8330.
+Memory consumption went from 352.2 MB to 349.6 MB.
+Total: 8.459200 ms (FindLiveObjects: 0.505300 ms CreateObjectMapping: 0.810200 ms MarkObjects: 6.599800 ms  DeleteObjects: 0.542900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 7.07 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8330.
+Memory consumption went from 354.9 MB to 352.3 MB.
+Total: 10.051000 ms (FindLiveObjects: 0.707800 ms CreateObjectMapping: 1.087600 ms MarkObjects: 7.727400 ms  DeleteObjects: 0.527300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.56 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8330.
+Memory consumption went from 357.6 MB to 355.0 MB.
+Total: 8.255500 ms (FindLiveObjects: 0.494000 ms CreateObjectMapping: 0.765200 ms MarkObjects: 6.460200 ms  DeleteObjects: 0.535400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 7.00 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.994 seconds
+Domain Reload Profiling: 3536ms
+	BeginReloadAssembly (1440ms)
+		DisableScriptedObjects (23ms)
+		CreateAndSetChildDomain (1077ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (153ms)
+	LoadAllAssembliesAndSetupDomain (919ms)
+		LoadAssemblies (741ms)
+		AnalyzeDomain (249ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (228ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (995ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (472ms)
+			ProcessInitializeOnLoadMethodAttributes (137ms)
+			AfterProcessingInitializeOnLoad (19ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 6.41 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7419 unused Assets / (6.1 MB). Loaded Objects now: 8333.
+Memory consumption went from 367.6 MB to 361.5 MB.
+Total: 11.211600 ms (FindLiveObjects: 0.854300 ms CreateObjectMapping: 2.182200 ms MarkObjects: 5.857900 ms  DeleteObjects: 2.316400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:47:07.8903368Z
+  Time since last request: 913.37888109999994 seconds.
+  importAddress: GUID: 3e1ef88aad07b6146a6604ae18534f6c - Path: Assets/scripts/RunManager.cs - Importer: PreviewImporter
+Importing 'GUID: 3e1ef88aad07b6146a6604ae18534f6c - Path: Assets/scripts/RunManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3e1ef88aad07b6146a6604ae18534f6c' -> (Import Result ID: '056eb8d9d0114aa2b15d7bcb41957efe') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2daf1f4fd93aabb531f631a09a9d00e6 DependenciesID=ae5c6e9456e94d11c58c1d45dd07a710 StaticDependenciesID=0a6e4864448421a340805fca9227c0fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:56:30.4781401Z
+  Time since last request: 562.57258620000005 seconds.
+  importAddress: GUID: cd34e0d7e1eaac644b6cbca77df08aaa - Path: Assets/scripts/Boss.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cd34e0d7e1eaac644b6cbca77df08aaa - Path: Assets/scripts/Boss.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cd34e0d7e1eaac644b6cbca77df08aaa' -> (Import Result ID: 'd956919994df5ac850a778727ceb3b72') in 0.110 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82e78232d2159af1677e2ca10dcc9729 DependenciesID=ba27182527a9c7b43b7478260e4c3111 StaticDependenciesID=0ff78c6bca3bd9f16f3ade61e754eeff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:56:30.6016743Z
+  Time since last request: 0.0005874 seconds.
+  importAddress: GUID: d929615d0cd112c43afb98102871f280 - Path: Assets/Audio/spacey_novanox-charge-up-sound-effect-447383.mp3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d929615d0cd112c43afb98102871f280 - Path: Assets/Audio/spacey_novanox-charge-up-sound-effect-447383.mp3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d929615d0cd112c43afb98102871f280' -> (Import Result ID: 'b7a2942b6b12bac6b61ba341fb39fef6') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c4a0345b795117319da1e4c391f036c DependenciesID=acb9303cd39ffe2164b9e7ca02e282c3 StaticDependenciesID=f711a3c026111653181ab0b5fd397cde 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:56:30.642338Z
+  Time since last request: 0.000498 seconds.
+  importAddress: GUID: cf92906d1cc99b84888f5d09e72a9c6b - Path: Assets/Audio/humordome-magic-burst-452852.mp3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cf92906d1cc99b84888f5d09e72a9c6b - Path: Assets/Audio/humordome-magic-burst-452852.mp3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cf92906d1cc99b84888f5d09e72a9c6b' -> (Import Result ID: '498d18d9007faf1a73655fbb95de1d08') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=882cfdffc27b2cddd5816495ccb3c5fb DependenciesID=719f5b90227ec20e4264f560863b8930 StaticDependenciesID=805fbba4fba8024fe98d39a3af7b7eae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.90 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7405 unused Assets / (5.8 MB). Loaded Objects now: 8334.
+Memory consumption went from 353.3 MB to 347.5 MB.
+Total: 12.234600 ms (FindLiveObjects: 0.885300 ms CreateObjectMapping: 2.085100 ms MarkObjects: 6.700900 ms  DeleteObjects: 2.562200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:56:41.8615838Z
+  Time since last request: 11.196553 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '15af09dc4a9a320cc80d9900cba610a3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e37313bb235ab4fa09f92226fdd16c01 DependenciesID=6da761a95455efffe3b72b38d3adb22f StaticDependenciesID=ab6b6cef555fb861b3f50121952d257f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:56:41.9547313Z
+  Time since last request: 0.0808117 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: 'd1b14af4c2b2d3b59e18a3db95d5e542') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18c82baf2d946fd672907b09f0860404 DependenciesID=8e2e9eeefdf552711690e6040724215f StaticDependenciesID=f21d6c17e87dd381cb7a6e08d70c0a48 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 9.70 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.406 seconds
+Domain Reload Profiling: 4364ms
+	BeginReloadAssembly (1551ms)
+		DisableScriptedObjects (33ms)
+		CreateAndSetChildDomain (1076ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (184ms)
+	LoadAllAssembliesAndSetupDomain (1185ms)
+		LoadAssemblies (968ms)
+		AnalyzeDomain (330ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (304ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1408ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (144ms)
+			ProcessInitializeOnLoadAttributes (698ms)
+			ProcessInitializeOnLoadMethodAttributes (186ms)
+			AfterProcessingInitializeOnLoad (25ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Refreshing native plugins compatible for Editor in 9.42 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.5 MB). Loaded Objects now: 8337.
+Memory consumption went from 355.8 MB to 350.3 MB.
+Total: 17.991600 ms (FindLiveObjects: 1.630900 ms CreateObjectMapping: 3.805400 ms MarkObjects: 8.938000 ms  DeleteObjects: 3.616200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.2929616Z
+  Time since last request: 19.3171777 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.3292332Z
+  Time since last request: 0.0203516 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.002 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.3498479Z
+  Time since last request: 0.0017707 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.3618534Z
+  Time since last request: 0.0005569 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.3860918Z
+  Time since last request: 0.0088414 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.4115003Z
+  Time since last request: 0.0133841 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.4347211Z
+  Time since last request: 0.0089527 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.4579592Z
+  Time since last request: 0.0072357 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.478743Z
+  Time since last request: 0.0083137 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.5040958Z
+  Time since last request: 0.0105694 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.5299059Z
+  Time since last request: 0.0095509 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.5542627Z
+  Time since last request: 0.0093041 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.5766833Z
+  Time since last request: 0.0094393 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.5998693Z
+  Time since last request: 0.0079101 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.621801Z
+  Time since last request: 0.0049809 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.6356141Z
+  Time since last request: 0.0026482 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.6570287Z
+  Time since last request: 0.0061515 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.6817146Z
+  Time since last request: 0.0122372 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.7040834Z
+  Time since last request: 0.0086336 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.7267527Z
+  Time since last request: 0.0095968 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.7497017Z
+  Time since last request: 0.0092362 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.7717783Z
+  Time since last request: 0.0064672 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.7943151Z
+  Time since last request: 0.0078795 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.8158681Z
+  Time since last request: 0.0070574 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.8402078Z
+  Time since last request: 0.0104052 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.864766Z
+  Time since last request: 0.0121015 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.8867621Z
+  Time since last request: 0.0069556 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.9107131Z
+  Time since last request: 0.0103102 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.9344375Z
+  Time since last request: 0.0100596 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:01.9548407Z
+  Time since last request: 0.0084776 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.5652219Z
+  Time since last request: 1.597824 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.6040158Z
+  Time since last request: 0.0249139 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.6287792Z
+  Time since last request: 0.0063408 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.6433233Z
+  Time since last request: 0.0014599 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.6615383Z
+  Time since last request: 0.0047188 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.6856524Z
+  Time since last request: 0.011082 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.7075873Z
+  Time since last request: 0.0089928 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.7303895Z
+  Time since last request: 0.010631 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.7520996Z
+  Time since last request: 0.0089025 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.7731479Z
+  Time since last request: 0.0079911 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.7954542Z
+  Time since last request: 0.0087532 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.8241214Z
+  Time since last request: 0.0162906 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.8507453Z
+  Time since last request: 0.0110508 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.8725578Z
+  Time since last request: 0.0097438 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.8942121Z
+  Time since last request: 0.0102193 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.9147623Z
+  Time since last request: 0.0077896 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.9362868Z
+  Time since last request: 0.0076042 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.9573274Z
+  Time since last request: 0.0083172 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:03.9793443Z
+  Time since last request: 0.0092086 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.0013294Z
+  Time since last request: 0.0105055 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.0219568Z
+  Time since last request: 0.0088397 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.0441052Z
+  Time since last request: 0.0091295 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.0663222Z
+  Time since last request: 0.0083198 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.0884819Z
+  Time since last request: 0.0105307 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.000 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.1106069Z
+  Time since last request: 0.0099738 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:57:04.1353348Z
+  Time since last request: 0.0085483 seconds.
+  importAddress: GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f21927f5579b57643b599f5b1f04ed9c - Path: Assets/scripts/MusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f21927f5579b57643b599f5b1f04ed9c' -> (Import Result ID: '00000000000000000000000000000000') in 0.001 seconds
+Import Error Code:(4)
+Message: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+  ERROR: Build asset version error: assets/scripts/musicmanager.cs in SourceAssetDB has modification time of '2026-08-16T16:56:40.7367311Z' while content on disk has modification time of '2026-08-16T16:56:55.2952635Z'
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 6.63 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.069 seconds
+Domain Reload Profiling: 3648ms
+	BeginReloadAssembly (1480ms)
+		DisableScriptedObjects (32ms)
+		CreateAndSetChildDomain (1090ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (148ms)
+	LoadAllAssembliesAndSetupDomain (918ms)
+		LoadAssemblies (734ms)
+		AnalyzeDomain (257ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (233ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1070ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (514ms)
+			ProcessInitializeOnLoadMethodAttributes (154ms)
+			AfterProcessingInitializeOnLoad (23ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+Refreshing native plugins compatible for Editor in 8.63 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.8 MB). Loaded Objects now: 8340.
+Memory consumption went from 358.2 MB to 352.4 MB.
+Total: 17.627400 ms (FindLiveObjects: 0.931900 ms CreateObjectMapping: 3.415000 ms MarkObjects: 9.912900 ms  DeleteObjects: 3.366600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.51 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8340.
+Memory consumption went from 355.6 MB to 353.0 MB.
+Total: 7.968800 ms (FindLiveObjects: 0.485600 ms CreateObjectMapping: 0.913800 ms MarkObjects: 6.067100 ms  DeleteObjects: 0.501600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:58:27.7261266Z
+  Time since last request: 83.57637699999999 seconds.
+  importAddress: GUID: 9e097a0a8676f134f8e95dfaa217a730 - Path: Assets/Free TryPack Game Music - Importer: PreviewImporter
+Importing 'GUID: 9e097a0a8676f134f8e95dfaa217a730 - Path: Assets/Free TryPack Game Music - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9e097a0a8676f134f8e95dfaa217a730' -> (Import Result ID: '7af959f785ef1345e9510e39ebdaca65') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f5d2299695d25847d810ec0251e922cc DependenciesID=f98308bb02ae45dfa37967fab32e941c StaticDependenciesID=49174b4f796b93229203f9d0446fb94f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:58:29.1012919Z
+  Time since last request: 1.3602209 seconds.
+  importAddress: GUID: 81340308d43d84c6fb4bcf68fb5066d3 - Path: Assets/Free TryPack Game Music/wav - Importer: PreviewImporter
+Importing 'GUID: 81340308d43d84c6fb4bcf68fb5066d3 - Path: Assets/Free TryPack Game Music/wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 81340308d43d84c6fb4bcf68fb5066d3' -> (Import Result ID: 'bba9af67f8258cc3d979867b7a967fc5') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fac028e4eeab214e5f906cf03ca4c00 DependenciesID=b174554f7f9b9c96a74cc1962d89504f StaticDependenciesID=ff04f89cf48c63ecfa1dcbb036aed4e1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:58:29.145449Z
+  Time since last request: 0.0301706 seconds.
+  importAddress: GUID: a23b90d6d06b54fca8b639437c3812fd - Path: Assets/Free TryPack Game Music/wav/01 2NEONS.wav - Importer: PreviewImporter
+Importing 'GUID: a23b90d6d06b54fca8b639437c3812fd - Path: Assets/Free TryPack Game Music/wav/01 2NEONS.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a23b90d6d06b54fca8b639437c3812fd' -> (Import Result ID: '42889c77757bc3606ccd2c7caa471f9d') in 1.368 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ac9a95948050d1ee7eee3e80bf1b9f7 DependenciesID=ff69c9940e65b29570d5196a91f9d102 StaticDependenciesID=2f158a0d5c873769e1ca6436df089465 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T16:58:30.5266114Z
+  Time since last request: 0.0000241 seconds.
+  importAddress: GUID: 576b7c71c872e4cc886dd1c9757f4e40 - Path: Assets/Free TryPack Game Music/wav/05 Silver.wav - Importer: PreviewImporter
+Importing 'GUID: 576b7c71c872e4cc886dd1c9757f4e40 - Path: Assets/Free TryPack Game Music/wav/05 Silver.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 576b7c71c872e4cc886dd1c9757f4e40' -> (Import Result ID: 'e02d5d7b2b437a2fc655f079cb0e73a2') in 1.444 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=915cf2d81f032783880b7963f0ce0491 DependenciesID=9847b40e54eeccaef4eacbce072935e9 StaticDependenciesID=77e66dbf26256fe34488db84284ad983 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 8.11 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.209 seconds
+Domain Reload Profiling: 4056ms
+	BeginReloadAssembly (1520ms)
+		DisableScriptedObjects (31ms)
+		CreateAndSetChildDomain (1079ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (172ms)
+	LoadAllAssembliesAndSetupDomain (1125ms)
+		LoadAssemblies (901ms)
+		AnalyzeDomain (325ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (302ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1210ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (583ms)
+			ProcessInitializeOnLoadMethodAttributes (157ms)
+			AfterProcessingInitializeOnLoad (25ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Refreshing native plugins compatible for Editor in 8.30 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.7 MB). Loaded Objects now: 8343.
+Memory consumption went from 360.3 MB to 354.5 MB.
+Total: 17.316400 ms (FindLiveObjects: 1.384300 ms CreateObjectMapping: 3.112800 ms MarkObjects: 9.235000 ms  DeleteObjects: 3.583500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 6.26 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.031 seconds
+Domain Reload Profiling: 3624ms
+	BeginReloadAssembly (1500ms)
+		DisableScriptedObjects (27ms)
+		CreateAndSetChildDomain (1094ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (151ms)
+	LoadAllAssembliesAndSetupDomain (906ms)
+		LoadAssemblies (733ms)
+		AnalyzeDomain (267ms)
+			TypeCache.Refresh (12ms)
+			BuildScriptInfoCaches (246ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1032ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (497ms)
+			ProcessInitializeOnLoadMethodAttributes (141ms)
+			AfterProcessingInitializeOnLoad (21ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Refreshing native plugins compatible for Editor in 6.65 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.3 MB). Loaded Objects now: 8346.
+Memory consumption went from 364.0 MB to 358.7 MB.
+Total: 12.897200 ms (FindLiveObjects: 0.863200 ms CreateObjectMapping: 2.335200 ms MarkObjects: 6.747400 ms  DeleteObjects: 2.950600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:01:42.1500157Z
+  Time since last request: 190.1632266 seconds.
+  importAddress: GUID: 4d8f272ba6daf5248b14e20997132dbc - Path: Assets/scripts/MainMenu.cs - Importer: PreviewImporter
+Importing 'GUID: 4d8f272ba6daf5248b14e20997132dbc - Path: Assets/scripts/MainMenu.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4d8f272ba6daf5248b14e20997132dbc' -> (Import Result ID: '4aa88fd6466c233ff80716627bf48c10') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b17947d69940fb912bc3729360d3fec DependenciesID=9e855d4147e91bc00ef0e484de5088cb StaticDependenciesID=160378f988dcbf2f330e71c6dace364a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 8.17 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.343 seconds
+Domain Reload Profiling: 4321ms
+	BeginReloadAssembly (1534ms)
+		DisableScriptedObjects (30ms)
+		CreateAndSetChildDomain (1088ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (176ms)
+	LoadAllAssembliesAndSetupDomain (1231ms)
+		LoadAssemblies (905ms)
+		AnalyzeDomain (335ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (312ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1344ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (646ms)
+			ProcessInitializeOnLoadMethodAttributes (189ms)
+			AfterProcessingInitializeOnLoad (23ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Refreshing native plugins compatible for Editor in 9.60 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.8 MB). Loaded Objects now: 8349.
+Memory consumption went from 368.0 MB to 362.2 MB.
+Total: 14.101800 ms (FindLiveObjects: 1.829300 ms CreateObjectMapping: 3.014800 ms MarkObjects: 6.532800 ms  DeleteObjects: 2.724000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 6.00 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.021 seconds
+Domain Reload Profiling: 3648ms
+	BeginReloadAssembly (1511ms)
+		DisableScriptedObjects (30ms)
+		CreateAndSetChildDomain (1094ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (146ms)
+	LoadAllAssembliesAndSetupDomain (940ms)
+		LoadAssemblies (767ms)
+		AnalyzeDomain (262ms)
+			TypeCache.Refresh (14ms)
+			BuildScriptInfoCaches (240ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1022ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (492ms)
+			ProcessInitializeOnLoadMethodAttributes (138ms)
+			AfterProcessingInitializeOnLoad (25ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Refreshing native plugins compatible for Editor in 8.64 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7420 unused Assets / (5.8 MB). Loaded Objects now: 8352.
+Memory consumption went from 372.2 MB to 366.4 MB.
+Total: 12.179200 ms (FindLiveObjects: 0.918800 ms CreateObjectMapping: 2.768000 ms MarkObjects: 5.909400 ms  DeleteObjects: 2.582400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:51.4516972Z
+  Time since last request: 727.58420349999994 seconds.
+  importAddress: GUID: 4d8f272ba6daf5248b14e20997132dbc - Path: Assets/scripts/MainMenu.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4d8f272ba6daf5248b14e20997132dbc - Path: Assets/scripts/MainMenu.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4d8f272ba6daf5248b14e20997132dbc' -> (Import Result ID: '65494cd765b30a5d7252c772f37d50be') in 0.093 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85aa46c82b90804d702146484d84e177 DependenciesID=6c9ec98c01f1e66e30b82b95a60b2abd StaticDependenciesID=f09331bbf12ea37a0214bf2da65c5b2c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:51.5646492Z
+  Time since last request: 0.0065053 seconds.
+  importAddress: GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dc36b3fdc14f47ebb36fd484a67e268a' -> (Import Result ID: 'f0ac3f00ab10b02e4c082faad9f180c7') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6030d29584aeafb694c79012d41dafa DependenciesID=8176f0557930e4298871049033988ed2 StaticDependenciesID=eb4be8bc130f0e37046959f4ba126b88 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:51.674848Z
+  Time since last request: 0.0005363 seconds.
+  importAddress: GUID: afb0c8ab1e53740ac8f490760e0f3c6d - Path: Assets/Free TryPack Game Music/wav/04 REVIVE LUVS(novocal).wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: afb0c8ab1e53740ac8f490760e0f3c6d - Path: Assets/Free TryPack Game Music/wav/04 REVIVE LUVS(novocal).wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: afb0c8ab1e53740ac8f490760e0f3c6d' -> (Import Result ID: 'd7733d243b32aed397aeb974a826731b') in 1.460 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb1c58d705340035ee373439da3d1b73 DependenciesID=54f192e75d715e1a146f6be434867ff3 StaticDependenciesID=cdd7f5f7b41358f258a9678dd8591c56 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:53.1540375Z
+  Time since last request: 0.0007032 seconds.
+  importAddress: GUID: ddbffc0ba002d49528b07d6fd2d9a169 - Path: Assets/Free TryPack Game Music/wav/02 Blue Garnet.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ddbffc0ba002d49528b07d6fd2d9a169 - Path: Assets/Free TryPack Game Music/wav/02 Blue Garnet.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ddbffc0ba002d49528b07d6fd2d9a169' -> (Import Result ID: 'a681d741be3f66b903a379f5e3484227') in 0.706 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e899bdba206ce8d448491f4bfe3ff482 DependenciesID=890a6ed558541598441ff1704e5c2029 StaticDependenciesID=8088ba62926c10aa1e01c634f4e30a70 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:53.8785934Z
+  Time since last request: 0.0007734 seconds.
+  importAddress: GUID: 576b7c71c872e4cc886dd1c9757f4e40 - Path: Assets/Free TryPack Game Music/wav/05 Silver.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 576b7c71c872e4cc886dd1c9757f4e40 - Path: Assets/Free TryPack Game Music/wav/05 Silver.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 576b7c71c872e4cc886dd1c9757f4e40' -> (Import Result ID: '2739d7e5764dd0b6d4a9fb9d56441359') in 1.493 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=672976fcd6b63886de57efdbad1b4d8d DependenciesID=1072d18798730efff67ea4ba77defc95 StaticDependenciesID=ba371713543f02bdac9146c72b1147d7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.84 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7406 unused Assets / (5.5 MB). Loaded Objects now: 8353.
+Memory consumption went from 366.5 MB to 361.0 MB.
+Total: 12.408100 ms (FindLiveObjects: 0.901500 ms CreateObjectMapping: 2.341000 ms MarkObjects: 6.726300 ms  DeleteObjects: 2.438400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:57.2717264Z
+  Time since last request: 1.8849497 seconds.
+  importAddress: GUID: 12f7c0e577bf892449904e30cce7a1e3 - Path: Assets/scripts/VolumeSettings.cs - Importer: PreviewImporter
+Importing 'GUID: 12f7c0e577bf892449904e30cce7a1e3 - Path: Assets/scripts/VolumeSettings.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 12f7c0e577bf892449904e30cce7a1e3' -> (Import Result ID: 'b7b801956a5e1bb59148b80dddf763ee') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bb85ada58021bb0515e50d9721a174a0 DependenciesID=3960d0465dc9fdf41457139ebb3d3402 StaticDependenciesID=08eedc376080a7b69cf3dd225488a906 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-16T17:13:57.3890832Z
+  Time since last request: 0.1043429 seconds.
+  importAddress: GUID: 12f7c0e577bf892449904e30cce7a1e3 - Path: Assets/scripts/VolumeSettings.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 12f7c0e577bf892449904e30cce7a1e3 - Path: Assets/scripts/VolumeSettings.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 12f7c0e577bf892449904e30cce7a1e3' -> (Import Result ID: 'd2c839e11c8ad9132ca31854e66cb6f7') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6062e20623db76fbdd4e72849e250bb DependenciesID=32127f5681041003fd1ab07ad3f827a9 StaticDependenciesID=38e01ea39432ac0249209c277fefeb0a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 9.49 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.455 seconds
+Domain Reload Profiling: 4685ms
+	BeginReloadAssembly (1684ms)
+		DisableScriptedObjects (32ms)
+		CreateAndSetChildDomain (1084ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (205ms)
+	LoadAllAssembliesAndSetupDomain (1303ms)
+		LoadAssemblies (1110ms)
+		AnalyzeDomain (394ms)
+			TypeCache.Refresh (16ms)
+			BuildScriptInfoCaches (365ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1456ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (696ms)
+			ProcessInitializeOnLoadMethodAttributes (196ms)
+			AfterProcessingInitializeOnLoad (27ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Refreshing native plugins compatible for Editor in 6.28 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7421 unused Assets / (5.7 MB). Loaded Objects now: 8356.
+Memory consumption went from 367.5 MB to 361.8 MB.
+Total: 13.164000 ms (FindLiveObjects: 0.888700 ms CreateObjectMapping: 2.378000 ms MarkObjects: 6.994900 ms  DeleteObjects: 2.901500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 6.61 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.238 seconds
+Domain Reload Profiling: 3960ms
+	BeginReloadAssembly (1477ms)
+		DisableScriptedObjects (48ms)
+		CreateAndSetChildDomain (1080ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (174ms)
+	LoadAllAssembliesAndSetupDomain (1042ms)
+		LoadAssemblies (836ms)
+		AnalyzeDomain (277ms)
+			TypeCache.Refresh (13ms)
+			BuildScriptInfoCaches (257ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1239ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (611ms)
+			ProcessInitializeOnLoadMethodAttributes (165ms)
+			AfterProcessingInitializeOnLoad (26ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+Refreshing native plugins compatible for Editor in 6.98 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7421 unused Assets / (5.9 MB). Loaded Objects now: 8359.
+Memory consumption went from 370.6 MB to 364.7 MB.
+Total: 14.133500 ms (FindLiveObjects: 1.310100 ms CreateObjectMapping: 3.121600 ms MarkObjects: 6.544300 ms  DeleteObjects: 3.156800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

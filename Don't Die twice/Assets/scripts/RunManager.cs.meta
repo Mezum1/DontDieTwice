@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3e1ef88aad07b6146a6604ae18534f6c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ghostPrefab: {fileID: 499615055717564114, guid: 5101669ff65c8014f9e32b082d2a9321, type: 3}
+  - playerPrefab: {fileID: 1668637766898892230, guid: bd704bdd34d32914a8391e3d2cb18b0d, type: 3}
+  - playerSpawnPoint: {instanceID: 0}
+  - enemyPrefab: {fileID: 6895491504619368431, guid: af08c165dfde4a2459a7c6309204fce9, type: 3}
+  - enemySpawnPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
