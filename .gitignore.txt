@@ -1,7 +1,7 @@
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-Logs/
-UserSettings/
+Don't Die twice/Library/
+Don't Die twice/Temp/
+Don't Die twice/Obj/
+Don't Die twice/Build/
+Don't Die twice/Builds/
+Don't Die twice/Logs/
+Don't Die twice/UserSettings/
