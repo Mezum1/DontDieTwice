@@ -21,12 +21,14 @@ public class VolumeSettings : MonoBehaviour
     [SerializeField] private string uiParameter = "UIVolume";
     [SerializeField] private string enemyParameter = "EnemyVolume";
 
+    [Header("Default Volume")]
+    [Range(0f, 1f)]
+    [SerializeField] private float defaultVolume = 0.8f;
+
     private const string MusicKey = "MusicVolume";
     private const string GunsKey = "GunsVolume";
     private const string UIKey = "UIVolume";
     private const string EnemyKey = "EnemyVolume";
-
-    private const float DefaultVolume = 0.8f;
 
     private void Awake()
     {
@@ -111,25 +113,25 @@ public class VolumeSettings : MonoBehaviour
         float musicVolume =
             PlayerPrefs.GetFloat(
                 MusicKey,
-                DefaultVolume
+                defaultVolume
             );
 
         float gunsVolume =
             PlayerPrefs.GetFloat(
                 GunsKey,
-                DefaultVolume
+                defaultVolume
             );
 
         float uiVolume =
             PlayerPrefs.GetFloat(
                 UIKey,
-                DefaultVolume
+                defaultVolume
             );
 
         float enemyVolume =
             PlayerPrefs.GetFloat(
                 EnemyKey,
-                DefaultVolume
+                defaultVolume
             );
 
         if (musicSlider != null)
@@ -237,7 +239,7 @@ public class VolumeSettings : MonoBehaviour
         if (audioMixer == null)
         {
             Debug.LogError(
-                "VolumeSettings: AudioMixer не призначений!"
+                "VolumeSettings: Audio Mixer не призначений!"
             );
 
             return;
@@ -264,35 +266,35 @@ public class VolumeSettings : MonoBehaviour
     public void ResetVolumes()
     {
         if (musicSlider != null)
-            musicSlider.value = DefaultVolume;
+            musicSlider.value = defaultVolume;
 
         if (gunsSlider != null)
-            gunsSlider.value = DefaultVolume;
+            gunsSlider.value = defaultVolume;
 
         if (uiSlider != null)
-            uiSlider.value = DefaultVolume;
+            uiSlider.value = defaultVolume;
 
         if (enemySlider != null)
-            enemySlider.value = DefaultVolume;
+            enemySlider.value = defaultVolume;
 
         PlayerPrefs.SetFloat(
             MusicKey,
-            DefaultVolume
+            defaultVolume
         );
 
         PlayerPrefs.SetFloat(
             GunsKey,
-            DefaultVolume
+            defaultVolume
         );
 
         PlayerPrefs.SetFloat(
             UIKey,
-            DefaultVolume
+            defaultVolume
         );
 
         PlayerPrefs.SetFloat(
             EnemyKey,
-            DefaultVolume
+            defaultVolume
         );
 
         PlayerPrefs.Save();

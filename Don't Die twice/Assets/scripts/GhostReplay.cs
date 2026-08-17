@@ -5,9 +5,18 @@ public class GhostReplay : MonoBehaviour
 {
     private List<RunRecorder.Snapshot> snapshots;
 
+    private List<float> fireballTimes;
+
     private float startTime;
 
+    private int nextFireballIndex;
+
     private GhostShoot ghostShoot;
+
+    [Header("Ghost Fireball")]
+    [SerializeField] private GameObject fireballPrefab;
+
+    [SerializeField] private Transform fireballPoint;
 
     private void Awake()
     {
@@ -34,14 +43,35 @@ public class GhostReplay : MonoBehaviour
                 "GhostReplay: GhostShoot не знайдений на Ghost!"
             );
         }
+
+        if (fireballPoint == null)
+        {
+            fireballPoint =
+                transform.Find(
+                    "FireballPoint"
+                );
+        }
+
+        if (fireballPoint == null)
+        {
+            Debug.LogError(
+                "GhostReplay: FireballPoint НЕ ЗНАЙДЕНИЙ на Ghost!"
+            );
+        }
     }
 
     public void StartReplay(
         List<RunRecorder.Snapshot> recordedSnapshots,
-        List<float> recordedShotTimes)
+        List<float> recordedShotTimes,
+        List<float> recordedFireballTimes)
     {
         snapshots =
             recordedSnapshots;
+
+        fireballTimes =
+            recordedFireballTimes;
+
+        nextFireballIndex = 0;
 
         startTime =
             Time.time;
@@ -54,8 +84,10 @@ public class GhostReplay : MonoBehaviour
             );
         }
 
-        if (snapshots != null &&
-            snapshots.Count > 0)
+        if (
+            snapshots != null &&
+            snapshots.Count > 0
+        )
         {
             transform.position =
                 snapshots[0].position;
@@ -69,21 +101,41 @@ public class GhostReplay : MonoBehaviour
         }
 
         Debug.Log(
-            "GhostReplay: STARTED | SNAPSHOTS = " +
-            (snapshots != null
-                ? snapshots.Count
-                : 0) +
+            "GhostReplay: STARTED | " +
+            "SNAPSHOTS = " +
+            (
+                snapshots != null
+                    ? snapshots.Count
+                    : 0
+            ) +
             " | SHOTS = " +
-            (recordedShotTimes != null
-                ? recordedShotTimes.Count
-                : 0)
+            (
+                recordedShotTimes != null
+                    ? recordedShotTimes.Count
+                    : 0
+            ) +
+            " | FIREBALLS = " +
+            (
+                fireballTimes != null
+                    ? fireballTimes.Count
+                    : 0
+            )
         );
     }
 
     private void Update()
     {
-        if (snapshots == null ||
-            snapshots.Count < 2)
+        ReplayMovement();
+
+        ReplayFireballs();
+    }
+
+    private void ReplayMovement()
+    {
+        if (
+            snapshots == null ||
+            snapshots.Count < 2
+        )
         {
             return;
         }
@@ -92,8 +144,12 @@ public class GhostReplay : MonoBehaviour
             Time.time -
             startTime;
 
-        if (currentTime >=
-            snapshots[snapshots.Count - 1].time)
+        if (
+            currentTime >=
+            snapshots[
+                snapshots.Count - 1
+            ].time
+        )
         {
             transform.position =
                 snapshots[
@@ -164,5 +220,66 @@ public class GhostReplay : MonoBehaviour
                 rotation
             );
     }
-}
 
+    private void ReplayFireballs()
+    {
+        if (
+            fireballTimes == null ||
+            fireballTimes.Count == 0
+        )
+        {
+            return;
+        }
+
+        if (fireballPrefab == null)
+        {
+            return;
+        }
+
+        if (fireballPoint == null)
+        {
+            return;
+        }
+
+        float currentTime =
+            Time.time -
+            startTime;
+
+        while (
+            nextFireballIndex <
+            fireballTimes.Count
+        )
+        {
+            float fireballTime =
+                fireballTimes[
+                    nextFireballIndex
+                ];
+
+            if (
+                currentTime <
+                fireballTime
+            )
+            {
+                break;
+            }
+
+            SpawnGhostFireball();
+
+            nextFireballIndex++;
+        }
+    }
+
+    private void SpawnGhostFireball()
+    {
+        GameObject fireball =
+            Instantiate(
+                fireballPrefab,
+                fireballPoint.position,
+                fireballPoint.rotation
+            );
+
+        Debug.Log(
+            "GHOST FIRED FIREBALL!"
+        );
+    }
+}

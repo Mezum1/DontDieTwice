@@ -10,6 +10,7 @@ public class RunManager : MonoBehaviour
 
     public List<RunRecorder.Snapshot> lastRun;
     public List<float> lastShotTimes;
+    public List<float> lastFireballTimes;
 
     public bool shouldSpawnGhost = false;
 
@@ -46,10 +47,6 @@ public class RunManager : MonoBehaviour
     [SerializeField] private Transform enemySpawnPoint;
 
     private bool isStartingRound = false;
-
-    // =====================================================
-    // AWAKE
-    // =====================================================
 
     private void Awake()
     {
@@ -88,10 +85,6 @@ public class RunManager : MonoBehaviour
     {
     }
 
-    // =====================================================
-    // START GAME
-    // =====================================================
-
     public void StartGame()
     {
         if (isStartingRound)
@@ -104,6 +97,7 @@ public class RunManager : MonoBehaviour
 
         lastRun = null;
         lastShotTimes = null;
+        lastFireballTimes = null;
         shouldSpawnGhost = false;
 
         RemoveOldGhosts();
@@ -121,20 +115,19 @@ public class RunManager : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // SAVE RUN
-    // =====================================================
-
     public void SaveRun(
         List<RunRecorder.Snapshot> snapshots,
-        List<float> shotTimes)
+        List<float> shotTimes,
+        List<float> fireballTimes)
     {
         Debug.Log(
             "RunManager: SaveRun() called"
         );
 
-        if (snapshots == null ||
-            snapshots.Count == 0)
+        if (
+            snapshots == null ||
+            snapshots.Count == 0
+        )
         {
             Debug.LogWarning(
                 "RunManager: Немає Snapshots для збереження!"
@@ -161,6 +154,19 @@ public class RunManager : MonoBehaviour
                 new List<float>();
         }
 
+        if (fireballTimes != null)
+        {
+            lastFireballTimes =
+                new List<float>(
+                    fireballTimes
+                );
+        }
+        else
+        {
+            lastFireballTimes =
+                new List<float>();
+        }
+
         shouldSpawnGhost = true;
 
         Debug.Log(
@@ -169,14 +175,12 @@ public class RunManager : MonoBehaviour
             lastRun.Count +
             " | SHOTS = " +
             lastShotTimes.Count +
+            " | FIREBALLS = " +
+            lastFireballTimes.Count +
             " | shouldSpawnGhost = " +
             shouldSpawnGhost
         );
     }
-
-    // =====================================================
-    // SAVE CURRENT RUN
-    // =====================================================
 
     public void SaveCurrentRun()
     {
@@ -220,33 +224,29 @@ public class RunManager : MonoBehaviour
             "Snapshots = " +
             recorder.snapshots.Count +
             " | Shots = " +
-            recorder.shotTimes.Count
+            recorder.shotTimes.Count +
+            " | Fireballs = " +
+            recorder.fireballTimes.Count
         );
 
         SaveRun(
             recorder.snapshots,
-            recorder.shotTimes
+            recorder.shotTimes,
+            recorder.fireballTimes
         );
     }
-
-    // =====================================================
-    // GHOST DATA
-    // =====================================================
 
     public void ClearGhostData()
     {
         lastRun = null;
         lastShotTimes = null;
+        lastFireballTimes = null;
         shouldSpawnGhost = false;
 
         Debug.Log(
             "RunManager: Ghost data CLEARED"
         );
     }
-
-    // =====================================================
-    // RETRY SAME ROUND
-    // =====================================================
 
     public void RetryCurrentRound()
     {
@@ -270,10 +270,6 @@ public class RunManager : MonoBehaviour
 
         isStartingRound = false;
     }
-
-    // =====================================================
-    // NEXT ROUND
-    // =====================================================
 
     public void StartNextRound()
     {
@@ -309,10 +305,6 @@ public class RunManager : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // REMOVE PLAYERS
-    // =====================================================
-
     private void RemoveOldPlayers()
     {
         GameObject[] players =
@@ -328,10 +320,6 @@ public class RunManager : MonoBehaviour
             }
         }
     }
-
-    // =====================================================
-    // REMOVE GHOSTS
-    // =====================================================
 
     private void RemoveOldGhosts()
     {
@@ -366,10 +354,6 @@ public class RunManager : MonoBehaviour
         }
     }
 
-    // =====================================================
-    // REMOVE ENEMIES
-    // =====================================================
-
     private void RemoveOldEnemies()
     {
         GameObject[] enemies =
@@ -391,14 +375,12 @@ public class RunManager : MonoBehaviour
         }
     }
 
-    // =====================================================
-    // SPAWN PLAYER
-    // =====================================================
-
     public void SpawnPlayer()
     {
-        if (playerPrefabs == null ||
-            playerPrefabs.Length == 0)
+        if (
+            playerPrefabs == null ||
+            playerPrefabs.Length == 0
+        )
         {
             Debug.LogError(
                 "RunManager: Character Prefabs не призначені!"
@@ -472,15 +454,13 @@ public class RunManager : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // SPAWN SELECTED GUN
-    // =====================================================
-
     private void SpawnSelectedGun(
         GameObject character)
     {
-        if (gunPrefabs == null ||
-            gunPrefabs.Length == 0)
+        if (
+            gunPrefabs == null ||
+            gunPrefabs.Length == 0
+        )
         {
             Debug.LogError(
                 "RunManager: Gun Prefabs not assigned!"
@@ -556,10 +536,6 @@ public class RunManager : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // FIND GUN MOUNT
-    // =====================================================
-
     private Transform FindGunMount(
         GameObject character)
     {
@@ -607,10 +583,6 @@ public class RunManager : MonoBehaviour
         return null;
     }
 
-    // =====================================================
-    // SPAWN ENEMY
-    // =====================================================
-
     public void SpawnEnemy()
     {
         if (enemySpawnPoint == null)
@@ -623,10 +595,6 @@ public class RunManager : MonoBehaviour
         }
 
         GameObject prefabToSpawn = null;
-
-        // =================================================
-        // BOSS EVERY X ROUNDS
-        // =================================================
 
         if (
             bossEveryXRounds > 0 &&
@@ -657,10 +625,6 @@ public class RunManager : MonoBehaviour
         }
         else
         {
-            // =============================================
-            // NORMAL / SHOOTER / TANK
-            // =============================================
-
             prefabToSpawn =
                 GetRandomEnemyPrefab();
 
@@ -673,10 +637,6 @@ public class RunManager : MonoBehaviour
                 return;
             }
         }
-
-        // =================================================
-        // SPAWN
-        // =================================================
 
         GameObject enemy =
             Instantiate(
@@ -697,15 +657,13 @@ public class RunManager : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // RANDOM ENEMY SELECTION
-    // =====================================================
-
     private GameObject GetRandomEnemyPrefab()
     {
-        if (enemyPrefab == null &&
+        if (
+            enemyPrefab == null &&
             enemyShooterPrefab == null &&
-            enemyTankPrefab == null)
+            enemyTankPrefab == null
+        )
         {
             return null;
         }
@@ -772,7 +730,8 @@ public class RunManager : MonoBehaviour
             return enemyPrefab;
         }
 
-        randomValue -= normalChance;
+        randomValue -=
+            normalChance;
 
         if (randomValue < shooterChance)
         {
@@ -797,10 +756,6 @@ public class RunManager : MonoBehaviour
 
         return enemyTankPrefab;
     }
-
-    // =====================================================
-    // SPAWN GHOST
-    // =====================================================
 
     public void SpawnGhost()
     {
@@ -831,11 +786,6 @@ public class RunManager : MonoBehaviour
             return;
         }
 
-        // =================================================
-        // IMPORTANT:
-        // ALWAYS REMOVE OLD GHOSTS BEFORE SPAWNING ONE
-        // =================================================
-
         RemoveOldGhosts();
 
         GameObject ghost =
@@ -865,7 +815,8 @@ public class RunManager : MonoBehaviour
         {
             replay.StartReplay(
                 lastRun,
-                lastShotTimes
+                lastShotTimes,
+                lastFireballTimes
             );
         }
         else
@@ -876,4 +827,3 @@ public class RunManager : MonoBehaviour
         }
     }
 }
-

@@ -10,6 +10,12 @@ public class HealthHUD : MonoBehaviour
     [SerializeField] private Slider enemyHPBar;
     [SerializeField] private TextMeshProUGUI enemyHPText;
 
+    [Header("Boss UI")]
+    [SerializeField] private GameObject bossHPUI;
+    [SerializeField] private TextMeshProUGUI bossNameText;
+    [SerializeField] private Slider bossHPBar;
+    [SerializeField] private TextMeshProUGUI bossHPText;
+
     [Header("Player UI")]
     [SerializeField] private TextMeshProUGUI playerNameText;
     [SerializeField] private Slider playerHPBar;
@@ -27,12 +33,9 @@ public class HealthHUD : MonoBehaviour
         Debug.Log("HealthHUD: START");
 
         HideEnemyUI();
+        HideBossUI();
         HidePlayerUI();
     }
-
-    // =====================================================
-    // UPDATE
-    // =====================================================
 
     private void Update()
     {
@@ -42,10 +45,6 @@ public class HealthHUD : MonoBehaviour
         FindPlayer();
         FindEnemy();
     }
-
-    // =====================================================
-    // GAME START
-    // =====================================================
 
     public void ShowPlayerHUD()
     {
@@ -63,7 +62,7 @@ public class HealthHUD : MonoBehaviour
     }
 
     // =====================================================
-    // FIND PLAYER
+    // PLAYER
     // =====================================================
 
     private void FindPlayer()
@@ -140,21 +139,33 @@ public class HealthHUD : MonoBehaviour
         if (foundEnemy == null)
             return;
 
-        // Якщо це той самий Enemy
-        if (currentEnemyHealth == foundEnemy)
+        Boss boss =
+            foundEnemy.GetComponent<Boss>();
+
+        if (boss != null)
         {
-            // Навіть якщо UI був вимкнений
-            // якимось іншим кодом — вмикаємо його.
+            ShowBossUI();
+
+            Debug.Log(
+                "HealthHUD: BOSS FOUND = " +
+                foundEnemy.gameObject.name
+            );
+        }
+        else
+        {
             ShowEnemyUI();
 
-            UpdateEnemyUI();
-
-            return;
+            Debug.Log(
+                "HealthHUD: NORMAL ENEMY FOUND = " +
+                foundEnemy.gameObject.name
+            );
         }
 
-        // =================================================
-        // НОВИЙ ENEMY
-        // =================================================
+        if (currentEnemyHealth == foundEnemy)
+        {
+            UpdateEnemyUI();
+            return;
+        }
 
         if (currentEnemyHealth != null)
         {
@@ -179,47 +190,63 @@ public class HealthHUD : MonoBehaviour
             foundEnemy.MaxHealth
         );
 
-        // ОБОВ'ЯЗКОВО ВМИКАЄМО UI
-        ShowEnemyUI();
-
         UpdateEnemyUI();
     }
 
     // =====================================================
-    // SHOW ENEMY UI
+    // NORMAL ENEMY UI
     // =====================================================
 
     private void ShowEnemyUI()
     {
         if (enemyHPUI != null)
-        {
             enemyHPUI.SetActive(true);
-        }
+
+        if (bossHPUI != null)
+            bossHPUI.SetActive(false);
 
         if (enemyNameText != null)
-        {
             enemyNameText.gameObject.SetActive(true);
-        }
 
         if (enemyHPBar != null)
-        {
             enemyHPBar.gameObject.SetActive(true);
-        }
 
         if (enemyHPText != null)
-        {
             enemyHPText.gameObject.SetActive(true);
-        }
     }
 
     // =====================================================
-    // HIDE ENEMY UI
+    // BOSS UI
     // =====================================================
+
+    private void ShowBossUI()
+    {
+        if (enemyHPUI != null)
+            enemyHPUI.SetActive(false);
+
+        if (bossHPUI != null)
+            bossHPUI.SetActive(true);
+
+        if (bossNameText != null)
+            bossNameText.gameObject.SetActive(true);
+
+        if (bossHPBar != null)
+            bossHPBar.gameObject.SetActive(true);
+
+        if (bossHPText != null)
+            bossHPText.gameObject.SetActive(true);
+    }
 
     private void HideEnemyUI()
     {
         if (enemyHPUI != null)
             enemyHPUI.SetActive(false);
+    }
+
+    private void HideBossUI()
+    {
+        if (bossHPUI != null)
+            bossHPUI.SetActive(false);
     }
 
     // =====================================================
@@ -234,10 +261,6 @@ public class HealthHUD : MonoBehaviour
         UpdateEnemyUI();
     }
 
-    // =====================================================
-    // UPDATE ENEMY UI
-    // =====================================================
-
     private void UpdateEnemyUI()
     {
         if (!gameStarted)
@@ -249,8 +272,20 @@ public class HealthHUD : MonoBehaviour
         if (!currentEnemyHealth.gameObject.activeInHierarchy)
             return;
 
-        // Завжди показуємо UI
-        ShowEnemyUI();
+        Boss boss =
+            currentEnemyHealth.GetComponent<Boss>();
+
+        bool isBoss =
+            boss != null;
+
+        if (isBoss)
+        {
+            ShowBossUI();
+        }
+        else
+        {
+            ShowEnemyUI();
+        }
 
         float current =
             currentEnemyHealth.CurrentHealth;
@@ -258,32 +293,75 @@ public class HealthHUD : MonoBehaviour
         float max =
             currentEnemyHealth.MaxHealth;
 
-        if (enemyHPBar != null)
-        {
-            enemyHPBar.minValue = 0f;
-            enemyHPBar.maxValue = max;
-            enemyHPBar.value = current;
-        }
+        // =================================================
+        // NORMAL ENEMY
+        // =================================================
 
-        if (enemyHPText != null)
+        if (!isBoss)
         {
-            enemyHPText.text =
-                Mathf.CeilToInt(current) +
-                " / " +
-                Mathf.CeilToInt(max);
-        }
-
-        if (enemyNameText != null)
-        {
-            if (currentEnemyInfo != null)
+            if (enemyHPBar != null)
             {
-                enemyNameText.text =
-                    currentEnemyInfo.EnemyName;
+                enemyHPBar.minValue = 0f;
+                enemyHPBar.maxValue = max;
+                enemyHPBar.value = current;
             }
-            else
+
+            if (enemyHPText != null)
             {
-                enemyNameText.text =
-                    "ENEMY";
+                enemyHPText.text =
+                    Mathf.CeilToInt(current) +
+                    " / " +
+                    Mathf.CeilToInt(max);
+            }
+
+            if (enemyNameText != null)
+            {
+                if (currentEnemyInfo != null)
+                {
+                    enemyNameText.text =
+                        currentEnemyInfo.EnemyName;
+                }
+                else
+                {
+                    enemyNameText.text =
+                        "ENEMY";
+                }
+            }
+        }
+
+        // =================================================
+        // BOSS
+        // =================================================
+
+        else
+        {
+            if (bossHPBar != null)
+            {
+                bossHPBar.minValue = 0f;
+                bossHPBar.maxValue = max;
+                bossHPBar.value = current;
+            }
+
+            if (bossHPText != null)
+            {
+                bossHPText.text =
+                    Mathf.CeilToInt(current) +
+                    " / " +
+                    Mathf.CeilToInt(max);
+            }
+
+            if (bossNameText != null)
+            {
+                if (currentEnemyInfo != null)
+                {
+                    bossNameText.text =
+                        currentEnemyInfo.EnemyName;
+                }
+                else
+                {
+                    bossNameText.text =
+                        "BOSS";
+                }
             }
         }
     }
@@ -299,10 +377,6 @@ public class HealthHUD : MonoBehaviour
     {
         UpdatePlayerUI();
     }
-
-    // =====================================================
-    // UPDATE PLAYER UI
-    // =====================================================
 
     private void UpdatePlayerUI()
     {
@@ -344,7 +418,7 @@ public class HealthHUD : MonoBehaviour
     }
 
     // =====================================================
-    // SHOW PLAYER UI
+    // PLAYER UI
     // =====================================================
 
     private void ShowPlayerUI()
@@ -358,10 +432,6 @@ public class HealthHUD : MonoBehaviour
         if (playerHPText != null)
             playerHPText.gameObject.SetActive(true);
     }
-
-    // =====================================================
-    // HIDE PLAYER UI
-    // =====================================================
 
     private void HidePlayerUI()
     {
@@ -394,16 +464,3 @@ public class HealthHUD : MonoBehaviour
         }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

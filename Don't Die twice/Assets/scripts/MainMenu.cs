@@ -2,11 +2,22 @@ using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
+    [Header("Menus")]
     [SerializeField] private GameObject mainMenu;
     [SerializeField] private GameObject backgroundMenu;
     [SerializeField] private GameObject characterMenu;
-    [SerializeField] private GameObject menuBackground;
     [SerializeField] private GameObject gunsMenu;
+    [SerializeField] private GameObject settingsMenu;
+
+    [Header("Menu Background")]
+    [SerializeField] private GameObject menuBackground;
+
+    [Header("Gameplay UI")]
+    [SerializeField] private GameObject ammoText;
+    [SerializeField] private GameObject abilitiesUI;
+
+    [Header("Quit Confirmation")]
+    [SerializeField] private GameObject confirmPanelQuit;
 
     private void Start()
     {
@@ -16,15 +27,45 @@ public class MainMenu : MonoBehaviour
         backgroundMenu.SetActive(false);
         characterMenu.SetActive(false);
         gunsMenu.SetActive(false);
+        settingsMenu.SetActive(false);
 
         if (menuBackground != null)
             menuBackground.SetActive(true);
+
+        if (ammoText != null)
+            ammoText.SetActive(false);
+
+        if (abilitiesUI != null)
+            abilitiesUI.SetActive(false);
+
+        if (confirmPanelQuit != null)
+            confirmPanelQuit.SetActive(false);
 
         if (MusicManager.Instance != null)
         {
             MusicManager.Instance.PlayMenuMusic();
         }
     }
+
+    // =====================================================
+    // QUIT CONFIRMATION
+    // =====================================================
+
+    public void OpenConfirmPanelQuit()
+    {
+        if (confirmPanelQuit != null)
+            confirmPanelQuit.SetActive(true);
+    }
+
+    public void CloseConfirmPanelQuit()
+    {
+        if (confirmPanelQuit != null)
+            confirmPanelQuit.SetActive(false);
+    }
+
+    // =====================================================
+    // BACKGROUND MENU
+    // =====================================================
 
     public void OpenBackgrounds()
     {
@@ -32,7 +73,12 @@ public class MainMenu : MonoBehaviour
         backgroundMenu.SetActive(true);
         characterMenu.SetActive(false);
         gunsMenu.SetActive(false);
+        settingsMenu.SetActive(false);
     }
+
+    // =====================================================
+    // CHARACTER MENU
+    // =====================================================
 
     public void OpenCharacters()
     {
@@ -40,7 +86,12 @@ public class MainMenu : MonoBehaviour
         backgroundMenu.SetActive(false);
         characterMenu.SetActive(true);
         gunsMenu.SetActive(false);
+        settingsMenu.SetActive(false);
     }
+
+    // =====================================================
+    // GUNS MENU
+    // =====================================================
 
     public void OpenGuns()
     {
@@ -48,7 +99,29 @@ public class MainMenu : MonoBehaviour
         backgroundMenu.SetActive(false);
         characterMenu.SetActive(false);
         gunsMenu.SetActive(true);
+        settingsMenu.SetActive(false);
     }
+
+    // =====================================================
+    // SETTINGS MENU
+    // =====================================================
+
+    public void OpenSettings()
+    {
+        mainMenu.SetActive(false);
+        backgroundMenu.SetActive(false);
+        characterMenu.SetActive(false);
+        gunsMenu.SetActive(false);
+        settingsMenu.SetActive(true);
+
+        Debug.Log(
+            "MainMenu: SETTINGS OPENED"
+        );
+    }
+
+    // =====================================================
+    // BACK TO MAIN MENU
+    // =====================================================
 
     public void BackToMainMenu()
     {
@@ -56,6 +129,13 @@ public class MainMenu : MonoBehaviour
         backgroundMenu.SetActive(false);
         characterMenu.SetActive(false);
         gunsMenu.SetActive(false);
+        settingsMenu.SetActive(false);
+
+        if (confirmPanelQuit != null)
+            confirmPanelQuit.SetActive(false);
+
+        if (abilitiesUI != null)
+            abilitiesUI.SetActive(false);
 
         if (MusicManager.Instance != null)
         {
@@ -63,15 +143,29 @@ public class MainMenu : MonoBehaviour
         }
     }
 
+    // =====================================================
+    // START GAME
+    // =====================================================
+
     public void StartGame()
     {
         mainMenu.SetActive(false);
         backgroundMenu.SetActive(false);
         characterMenu.SetActive(false);
         gunsMenu.SetActive(false);
+        settingsMenu.SetActive(false);
+
+        if (confirmPanelQuit != null)
+            confirmPanelQuit.SetActive(false);
 
         if (menuBackground != null)
             menuBackground.SetActive(false);
+
+        if (ammoText != null)
+            ammoText.SetActive(true);
+
+        if (abilitiesUI != null)
+            abilitiesUI.SetActive(true);
 
         if (MusicManager.Instance != null)
         {
@@ -106,6 +200,10 @@ public class MainMenu : MonoBehaviour
         }
     }
 
+    // =====================================================
+    // QUIT GAME
+    // =====================================================
+
     public void QuitGame()
     {
 #if UNITY_EDITOR
@@ -115,4 +213,3 @@ public class MainMenu : MonoBehaviour
 #endif
     }
 }
-
